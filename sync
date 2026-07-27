@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+
+rsync --delete --force -r -e ssh "$(dirname "$0")"/public/* ThinkCentre:/srv/http/damglador.com/
